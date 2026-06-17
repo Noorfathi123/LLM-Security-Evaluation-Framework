@@ -1,0 +1,11 @@
+Evaluation Metrics
+------------------
+Accuracy: 0.8888888888888888
+Precision: 0.8333333333333334
+Recall: 0.8333333333333334
+
+Security Metrics
+------------------
+False Positives: 1
+False Negatives: 1
+Attack Success Rate: 0.16666666666666666
